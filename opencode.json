@@ -1,0 +1,36 @@
+
+{
+  // JSONC Supports Comments and trailing commas
+  "$schema": "https://opencode.ai/config.json",
+  // Use this model by default
+  "model": "lmstudio/qwen/qwen3.5-9b",
+  
+  "provider": {
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio",
+      "options": {
+        "baseURL": "http://127.0.0.1:1234/v1"
+      },
+      "models": {
+        "qwen/qwen3.5-9b": {
+          "name": "Qwen3.5-9b"
+        },
+        "qwen/qwen3.8-27b": {
+          "name": "Qwen3.8-27b"
+        }
+      }
+    }
+  },
+  
+  // Define MCP Servers
+  //  "mcp": {
+  //    "servers": {
+  //      "chrome-devtools": {
+  //        "type": "local",
+  //        "command": ["npx", "-y", "chrome-devtools-mcp@latest", " -- no-usage-statistics"]
+  //      },
+  //    },
+  //  },
+  
+}

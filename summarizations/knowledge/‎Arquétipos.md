@@ -1,0 +1,1 @@
+Arquétipos são padrões universais e inconscientes, fundamentados por Carl Jung, que moldam comportamentos, mitos e narrativas humanas. Diferente de estereótipos superficiais, estruturam o sentido e a psicologia através de símbolos recorrentes na cultura, literatura e marcas.

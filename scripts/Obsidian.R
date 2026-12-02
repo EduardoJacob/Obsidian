@@ -1,7 +1,7 @@
 
 
 # Load Functions ----
-source("ObsidianFunctions.R")
+minifunctions::sourcefolder("functions")
 
 # Select Obsidian Path and Folders ----
 obsidian_path = "C:/MEGA/Obsidian"
@@ -25,6 +25,9 @@ obsidian_folders = obsidian_folders[!grepl("^\\_", basename(obsidian_folders))]
 # ( or generate them manually in the yaml folder)
 for (folder in obsidian_folders) GenerateYAMLfrontmatter(folder)
 
+# Start LM Studio if needed (if terminal already in use, close terminal panel and run again)
+# rstudiotools::terminal("./powershell/LMstudioStart.ps1",caption="LM Studio")
+
 # Generate AI summarizations for all notes in Obsidian folder ----
 # Uses free Gemini model, but needs API key set in environment variable "GEMINI_API_KEY"
 for (folder in obsidian_folders) GenerateSummarizations(folder)
@@ -42,7 +45,7 @@ for (folder in obsidian_folders) InsertYAMLfrontmatter(folder)
 # ConvertHTMLtoMarkdown() 
 
 # Append a blank line to the end of each note in Obsidian folder in order to force refresh of the note in Obsidian
-for (folder in obsidian_folders) InsertBlankLine(folder)
+# for (folder in obsidian_folders) InsertBlankLine(folder)
 
 for (folder in obsidian_folders) RecommendNewTopics(folder,num_topics = 5)
 

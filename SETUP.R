@@ -1,4 +1,13 @@
 
+
+# Split functions into separate files
+# fn_names <- Filter(function(x) is.function(get(x, envir = .GlobalEnv)), ls(envir = .GlobalEnv))
+# 
+# for (fn in fn_names) {
+#   dump(fn, file = file.path("functions", paste0(fn, ".R")), envir = .GlobalEnv)
+# }
+
+
 # Install packages
 # pak::pak("eduardojacob/rstudiotools")
 # pak::pak("eduardojacob/aitools")
@@ -22,22 +31,33 @@ usethis::browse_github()
 # usethis::use_git_ignore("voices")
 # usethis::use_git_ignore("transcriptions")
 
-# Start LM Studio if needed (if terminal already in use, close terminal panel and run again)
-terminal_id = rstudiotools::terminal("./powershell/LMstudioStart.ps1",caption="Claude")
-# Start Claude Code if needed ( Claude Code is failing with my qwen model )
-# terminal_id = rstudiotools::terminal("claude --model qwen/qwen3.5-9b",terminal_id = terminal_id)
-
-# prompt = "Review the project and update claude.md to reflect the current architecture and recent changes."
-# terminal_id = rstudiotools::terminal(prompt, terminal_id = terminal_id)
-# terminal_id = rstudiotools::terminal("qual a capital de El Salvador ?", terminal_id = terminal_id)
-
-
-
-
 minifunctions::imagegrid("P:/DISKD/Youtube R Programming/AppLogos")
  
 rstudiotools::displaymedia("./screenshots")
  
+
+# Start LM Studio ----
+rstudiotools::terminal(command="./powershell/LMstudioStart.ps1",caption="LMstudio")
+
+# Start opencode which runs on LM Studio ----
+# https://opencode.ai/docs
+rstudiotools::terminal(command="opencode",caption="opencode")
+
+# Request Project Summarization 
+prompt = readLines(file.path("prompts","AnalyzeProject.txt"))
+prompt = paste(prompt,collapse="\n")
+cat(prompt)
+rstudiotools::terminal(command=prompt,caption="opencode")
+
+
+
+
+
+
+
+
+
+
 
 
 

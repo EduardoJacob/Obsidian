@@ -1,0 +1,1 @@
+OpenCode Desktop and CLI share a core agent engine, differing primarily in interface and capabilities. Desktop excels with a visual GUI, persistent browser, and media tasks, while CLI provides terminal navigation, lightweight execution, and automation for CI/CD workflows.

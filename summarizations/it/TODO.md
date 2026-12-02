@@ -1,0 +1,1 @@
+In an R project, create a `TODO.md` file in the root directory to track tasks using prioritized markdown checklists, and use `TODO:` or `FIXME:` comments inside R scripts for local code-level reminders.

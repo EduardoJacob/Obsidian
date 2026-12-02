@@ -1,0 +1,1 @@
+Function pipelining replaces nested functions with a sequence of concatenated operations using a pipe operator (`|>`). While native in languages like R, F#, and Elixir, languages like Python and Rust rely on external libraries or method chaining.

@@ -1,0 +1,1 @@
+In AI software engineering, SDD stands for Spec-Driven Development. It replaces ad-hoc prompting with structured, version-controlled specifications and global rules, acting as a single source of truth to guide AI coding agents and ensure consistent architectural standards.

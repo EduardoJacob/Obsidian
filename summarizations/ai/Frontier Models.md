@@ -1,0 +1,1 @@
+A frontier model is a cutting-edge, large-scale AI sitting at the absolute bleeding edge of capabilities. Defined by massive compute and state-of-the-art general reasoning, these expensive models push the upper bound of intelligence before quickly becoming tomorrow's baseline.

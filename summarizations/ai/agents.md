@@ -1,0 +1,1 @@
+An AI agent is more than just an LLM with tools; it is a reasoning engine embedded in a dynamic loop that repeatedly decides actions, executes tools, observes results, and continues reasoning until it achieves its goal.

@@ -1,0 +1,1 @@
+YouTube Shorts are mobile-first, vertical up to 3-minute videos optimized for rapid swiping. Unlike horizontal long-form videos with dedicated discovery and monetization, Shorts use a 1080x1920 resolution, the mobile Shorts Audio Library, and separate algorithms for fast-paced audience reach.
