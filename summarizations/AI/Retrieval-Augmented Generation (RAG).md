@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation (RAG) is an AI technique that allows language models to answer questions using external documents, such as an Obsidian vault. By combining semantic search with local vector databases, RAG retrieves relevant information and provides it as context without retraining the model.

@@ -1,0 +1,1 @@
+To give web access to your local Qwen model in LM Studio, configure a search MCP server inside OpenCode (using `opencode.json` and a Tavily API key). Alternatively, use the Tavily CLI to save precious local model context tokens.

@@ -1,0 +1,1 @@
+The note categorizes new asynchronous background agents into three types: proactive personal agents (Claude Duet, Dots, Muse, Grok Bot), software engineering agents (Codex, Claude Code, Cursor, Devin, Copilot, Replicas, Google Antigravity), and self-hosted open-source agents (OpenClaw, Hermes Agent).

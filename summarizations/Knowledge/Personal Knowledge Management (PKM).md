@@ -1,0 +1,1 @@
+PKM builds an external memory by capturing, organizing, connecting, developing, and retrieving information to transform data into knowledge. Tools like Obsidian enable interconnected notes, while methodologies like Zettelkasten structure this system for learning without accumulating isolated documents.

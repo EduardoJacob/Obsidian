@@ -1,0 +1,1 @@
+An Automatic Speech Recognition (ASR) model converts spoken audio into text using neural networks. Used in voice assistants and transcription tools, ASR differs from Text-to-Speech (TTS), which reverses the process by turning text into spoken audio.

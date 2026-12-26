@@ -1,0 +1,1 @@
+GPT (Generative Pre-trained Transformer) is a neural network model using transformer architecture and self-attention to generate text autoregressively. While versatile and fluent in tasks like coding and summarization, it requires careful alignment and can still hallucinate.

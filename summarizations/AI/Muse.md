@@ -1,0 +1,1 @@
+Meta’s Muse is a consumer-focused AI agent that performs background tasks like shopping and travel booking. Unlike standard chatbots, it acts persistently and can be used via a dedicated app, web interface, or WhatsApp.

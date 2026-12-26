@@ -1,0 +1,1 @@
+OpenCode stores config in `.opencode/` while sharing skills via `.agents/skills/`. Verify loaded files using CLI logs (`--print-logs`), TUI commands (`/skills`, `/status`), or Process Monitor to confirm configuration and resource discovery paths.

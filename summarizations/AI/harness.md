@@ -1,0 +1,1 @@
+In AI engineering, a harness is the operational runtime surrounding a model. Acting as the system's execution environment, it manages tool dispatch, state, feedback loops, and guardrails to transform a passive, stateless model into a functional, multi-step agent.

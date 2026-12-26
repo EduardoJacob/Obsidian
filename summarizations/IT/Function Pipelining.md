@@ -1,0 +1,1 @@
+This note explains **Function Pipelining**, a programming technique that replaces nested functions with a sequence of concatenated functions using a pipe operator (`|>`). It compares native support across languages like R, F#, and Elixir, and discusses alternatives in Python and Rust.

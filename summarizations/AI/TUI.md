@@ -1,0 +1,1 @@
+A Terminal User Interface (TUI) is a keyboard-driven, multi-pane dashboard rendered inside the command line. For AI agents, it provides high-density visibility into tool use, live status, and human-in-the-loop approvals without requiring developers to leave their terminal environment.

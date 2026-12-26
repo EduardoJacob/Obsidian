@@ -1,0 +1,1 @@
+The R ecosystem is a modular environment for statistical computing, data analysis, and reproducible reporting. It combines a lightweight core language with thousands of community packages, CRAN repositories, comprehensive visualization tools, and IDEs like RStudio for robust data workflows.

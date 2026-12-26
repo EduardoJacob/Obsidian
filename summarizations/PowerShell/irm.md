@@ -1,0 +1,1 @@
+In Windows PowerShell, `irm` is the alias for `Invoke-RestMethod`, used to query web APIs and parse JSON or XML into usable objects. While efficient for automation, piping `irm` directly into `iex` poses security risks by executing unverified remote code.

@@ -1,0 +1,1 @@
+The Rust toolchain is a cohesive suite of command-line tools—primarily managed by `rustup`, compiled by `rustc`, and built via `cargo`—alongside linters, formatters, and standard libraries that collectively compile, test, and manage Rust projects.

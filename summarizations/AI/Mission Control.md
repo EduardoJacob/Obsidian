@@ -1,0 +1,1 @@
+In AI, a "Mission Control" is a centralized control plane that orchestrates, supervises, and governs autonomous agents and multi-agent systems. It replaces scattered chat windows with task tracking, real-time observability, and human-in-the-loop governance for complex workflows.

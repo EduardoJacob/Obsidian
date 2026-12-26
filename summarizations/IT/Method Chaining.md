@@ -1,0 +1,1 @@
+Method chaining invokes operations directly on an object using dot notation, tying logic to a specific class. Conversely, function pipelining passes immutable values through decoupled, standalone functions using a pipe operator, offering greater flexibility for data transformations.

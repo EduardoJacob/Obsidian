@@ -1,0 +1,1 @@
+The Context7 MCP uses optional API keys. You authenticated via browser OAuth, which securely manages access tokens without a static key. While API keys are best for headless environments, OAuth is ideal for interactive tools like OpenCode.

@@ -1,0 +1,1 @@
+Programming paradigms are mental models for structuring code. The four core styles are imperative/procedural (step-by-step state mutation), object-oriented (encapsulated state), functional (pure, immutable pipelines), and declarative (focusing on desired outcomes). Most modern languages are multi-paradigm.

@@ -1,0 +1,1 @@
+Hoshin Kanri is a strategic planning methodology using the X-matrix and "catchball" communication. It aligns long-term company vision with daily execution, ensuring every level of the organization works cohesively toward breakthrough objectives and continuous improvement.

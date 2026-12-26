@@ -1,0 +1,1 @@
+No, NZXT fans cannot connect directly to an MSI motherboard without an NZXT hub because the 8-pin connector is proprietary. However, you can use them with an NZXT 8-pin splitter adapter cable to connect PWM power and 5V ARGB.

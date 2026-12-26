@@ -1,0 +1,1 @@
+Gnosticism is an ancient religious movement claiming salvation through secret, spiritual knowledge of the divine, whereas agnosticism is a modern philosophical stance that the existence of God is currently unknown or inherently unknowable.

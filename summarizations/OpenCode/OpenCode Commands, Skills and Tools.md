@@ -1,0 +1,1 @@
+In OpenCode, custom commands are user-triggered prompt shortcuts, skills are agent-loaded Markdown playbooks providing domain knowledge, and tools are executable functions that allow the AI to interact with your environment.

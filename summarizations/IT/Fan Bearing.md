@@ -1,0 +1,1 @@
+The note explains Intel's Innovation Platform Framework Fan Participant driver, which coordinates PC cooling via firmware and Windows. It also defines computer fan bearings—specifically sleeve, rifle, fluid dynamic, and ball bearings—comparing their lifespan, noise, and cost.

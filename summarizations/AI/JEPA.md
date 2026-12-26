@@ -1,0 +1,1 @@
+JEPA is a self-supervised AI architecture that learns by predicting abstract representations of future inputs in latent space rather than raw data. By avoiding pixel-level details and preventing collapse, it efficiently models structure and dynamics for applications like robotics.

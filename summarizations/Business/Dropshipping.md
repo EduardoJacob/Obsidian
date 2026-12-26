@@ -1,0 +1,1 @@
+Dropshipping é um modelo de comércio eletrónico onde vende produtos sem stock próprio. Funciona como intermediário: o cliente compra, você encomenda ao fornecedor, que envia diretamente ao consumidor, lucrando com a margem de preço, focando-se no marketing.

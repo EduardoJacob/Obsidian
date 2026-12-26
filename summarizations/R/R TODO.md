@@ -1,0 +1,1 @@
+In an R project, place a `TODO.md` file in the root directory to track prioritized tasks using Markdown checkboxes. Combine this with `TODO` and `FIXME` comments inside your R scripts for local implementation details and lightweight project management.

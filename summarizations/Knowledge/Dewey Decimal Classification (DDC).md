@@ -1,0 +1,1 @@
+Created by Melvil Dewey in 1876, the Dewey Decimal System organizes library books by subject using ten broad numeric classes (000–999). It subdivides these numbers infinitely with decimals to group related topics together, remaining standard in public and school libraries.

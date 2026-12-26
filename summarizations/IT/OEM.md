@@ -1,0 +1,1 @@
+An OEM, or Original Equipment Manufacturer, produces parts or products that another company sells under its own brand. They manufacture items based on the buyer's designs, commonly seen in software licenses, automotive parts, and hardware supply chains.

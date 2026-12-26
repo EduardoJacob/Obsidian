@@ -1,0 +1,1 @@
+The `npx` command, bundled with npm for Node.js, allows Windows 11 users to execute Node.js packages and CLI tools on demand without permanent local or global installation, avoiding system clutter while supporting wrappers for various programming languages.

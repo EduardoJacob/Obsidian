@@ -1,0 +1,1 @@
+JSON is a strict, standardized data-interchange format. In contrast, JSONC is an informal, tool-specific extension that allows comments and trailing commas inside JSON-like files, commonly used for configuration purposes.

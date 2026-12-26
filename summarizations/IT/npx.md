@@ -1,0 +1,1 @@
+The `npx` command in Windows 11 executes Node.js packages and local CLI tools on demand without requiring permanent local or global installation. It prevents system clutter, runs project binaries directly, and fetches disposable packages through a temporary cache.

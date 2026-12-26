@@ -1,0 +1,1 @@
+OpenCode Desktop offers a visual GUI with stateful browser integration and media handling, while OpenCode CLI provides a terminal UI optimized for keyboard navigation, SSH sessions, scripting, and CI/CD automation. Both share the same underlying core agent engine.

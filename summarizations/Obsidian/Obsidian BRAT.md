@@ -1,0 +1,1 @@
+BRAT is an Obsidian utility plugin that automates installing, testing, and updating beta plugins and themes directly from GitHub, bypassing the official directory. Users must exercise caution, as these unvetted repositories lack standard security reviews.

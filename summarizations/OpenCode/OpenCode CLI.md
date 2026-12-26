@@ -1,0 +1,1 @@
+The OpenCode CLI manages sessions, plugins, models, and servers using subcommands like `run`, `session`, and `auth`. It supports flags for standalone servers, auto-approving permissions, continuing sessions, and setting log levels.

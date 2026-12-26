@@ -1,0 +1,1 @@
+A VPS is a rented virtual computer with dedicated resources like CPU and RAM, offering root access between shared hosting and dedicated servers. Ideal for web hosting or automation, providers like Hetzner and DigitalOcean ensure affordable remote accessibility anywhere.

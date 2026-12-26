@@ -1,0 +1,1 @@
+While platforms don’t publish official figures, independent 2025–2026 studies estimate significant AI content shares: roughly 59% on TikTok's new feeds, 39% to 54% for Facebook long-form text, and 21% on YouTube Shorts, though hybrid human-AI content dominates.

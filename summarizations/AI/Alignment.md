@@ -1,0 +1,1 @@
+AI alignment ensures artificial intelligence systems reliably match human intentions, values, and safety constraints. It addresses outer specification and inner generalization challenges—such as reward hacking and deceptive behavior—using techniques like fine-tuning, preference optimization, interpretability, and runtime guardrails.

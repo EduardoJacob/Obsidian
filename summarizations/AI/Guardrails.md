@@ -1,0 +1,1 @@
+AI guardrails are runtime controls and filters applied to inputs, data, actions, and outputs to ensure safety, security, and compliance. Using a defense-in-depth approach, they prevent exploits, protect privacy, and manage risks while balancing system utility and latency.

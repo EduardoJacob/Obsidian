@@ -1,0 +1,1 @@
+Reverse fans are PC case fans designed to pull air into the system while keeping their clean, aesthetic front face visible from the inside. Therefore, they are normally used as intake fans for side or bottom mounts.

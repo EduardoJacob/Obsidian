@@ -1,0 +1,1 @@
+Tinkering means exploring and improving things through casual trial-and-error without a rigid plan. Portuguese lacks a direct equivalent, but uses terms like *mexer* for physical experimentation, and *afinar* or *fazer pequenos ajustes* for technical tweaking.

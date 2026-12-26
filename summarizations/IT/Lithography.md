@@ -1,0 +1,1 @@
+Over the last two decades, leading-edge semiconductor lithography has advanced from 65 nm to 2 nm. Key milestones include immersion DUV, the transition to 3D FinFETs, the adoption of EUV lithography, and current Gate-All-Around nanosheets with backside power.

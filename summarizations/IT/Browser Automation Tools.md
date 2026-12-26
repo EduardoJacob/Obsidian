@@ -1,0 +1,1 @@
+Cheerio, Playwright, Puppeteer, and Selenium are web scraping and browser automation tools. Cheerio is a fast HTML parser for static pages, while Playwright, Puppeteer, and Selenium are headless browser frameworks used for dynamic scraping and end-to-end testing across various languages and browsers.

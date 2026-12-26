@@ -1,0 +1,1 @@
+Claude Duet and Claude Code are both Anthropic AI agents. Unlike the reactive, local Claude Code, Claude Duet is an asynchronous, background ambient agent running in the cloud to manage workflows, using "Human-on-the-Loop" oversight.

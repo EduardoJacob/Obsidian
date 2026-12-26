@@ -1,0 +1,1 @@
+An A/B test is a controlled experiment where two random groups compare a baseline version against a modified version to measure a specific metric. To ensure valid results, practitioners must maintain proper sample sizes, guardrail metrics, and statistical integrity.

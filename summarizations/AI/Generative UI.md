@@ -1,0 +1,1 @@
+Generative UI is an approach where AI dynamically creates or selects interactive interface components—like charts, tables, or widgets—at runtime based on user intent, balancing conversational flexibility with structured visual controls while presenting significant engineering and sandboxing challenges.

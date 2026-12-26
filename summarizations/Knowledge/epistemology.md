@@ -1,0 +1,1 @@
+Epistemology is the philosophical study of knowledge, examining its nature, limits, and sources. It investigates what distinguishes true knowledge from mere belief, exploring major theories like rationalism, empiricism, and pragmatism to understand how humans acquire and justify information.

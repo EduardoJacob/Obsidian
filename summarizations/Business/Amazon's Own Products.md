@@ -1,0 +1,1 @@
+Yes, Amazon sells its own products through consumer electronics (Amazon Devices), various private-label store brands like Amazon Basics and Amazon Essentials, and traditional first-party retail by buying inventory wholesale directly from manufacturers to resell.

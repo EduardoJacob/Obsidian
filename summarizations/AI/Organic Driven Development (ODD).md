@@ -1,0 +1,1 @@
+Organic Driven Development (ODD) is an AI-assisted software engineering methodology that balances rapid vibe coding and rigid Spec-Driven Development by proportionally scaling planning, documentation, and verification to match the specific size and risk of each task.

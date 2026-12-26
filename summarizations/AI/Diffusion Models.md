@@ -1,0 +1,1 @@
+Diffusion models are AI systems that generate new data, like images, by learning to reverse a process that gradually adds random noise. They efficiently create structured content from pure randomness, serving as the foundation for modern generators.

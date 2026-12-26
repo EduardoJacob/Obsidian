@@ -1,0 +1,1 @@
+The R toolchain encompasses the statistical runtime, CRAN packages, IDEs like RStudio, data wrangling ecosystems, and reproducible reporting tools. On Windows, Rtools provides the C, C++, and Fortran compilers necessary for building packages from source.

@@ -1,0 +1,1 @@
+In Rust, a crate is the fundamental unit of compilation and code sharing, functioning as either an executable binary or a reusable library. Packages manage crates, while Crates.io serves as the public registry for sharing them.

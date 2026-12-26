@@ -1,0 +1,1 @@
+BERT (Bidirectional Encoder Representations from Transformers) is a Google-developed NLP model that uses bidirectional context via a Transformer encoder to understand the meaning of words. Unlike generative GPT models, BERT excels at text analysis, classification, and search.

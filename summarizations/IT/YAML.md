@@ -1,0 +1,1 @@
+YAML is a human-readable data serialization format using indentation instead of brackets for structure. Ideal for configuration files and CI/CD pipelines, it relies on key-value pairs, lists, and nested objects without allowing tabs.

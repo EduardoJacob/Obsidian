@@ -1,0 +1,1 @@
+**p(doom)** is a subjective probability estimating the chance that advanced AI will cause human extinction. Ranging from near 0% to over 50%, these estimates gauge risk tolerance, though critics argue the metric lacks scientific rigor and distracts from present-day harms.

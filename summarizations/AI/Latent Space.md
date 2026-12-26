@@ -1,0 +1,1 @@
+Latent space is a multi-dimensional mathematical map where AI organizes hidden concepts as coordinates. Similar ideas cluster together, allowing generative AI to navigate this space, blend features, and create entirely new data by combining different points.

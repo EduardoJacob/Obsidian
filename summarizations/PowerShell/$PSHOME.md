@@ -1,0 +1,1 @@
+To configure PowerShell 7.7.0 in your terminal settings, run the `$PSHOME` command to find its installation path (`C:\Program Files\WindowsApps\...`), then paste that folder location into your global terminal options.

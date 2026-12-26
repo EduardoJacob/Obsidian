@@ -1,0 +1,1 @@
+Context engineering is the dynamic design and management of an LLM's full input payload—including rules, retrieved facts, tools, and history—to maximize accuracy, prevent attention dilution, reduce token costs, and avoid the limitations of simple prompt engineering.

@@ -1,0 +1,1 @@
+A System in Package (SiP) combines multiple distinct integrated circuits, such as processors and memory, into a single module using advanced interconnects and die stacking. Unlike a monolithic SoC, a SiP enables heterogeneous integration across different manufacturing nodes, maximizing flexibility and yield.

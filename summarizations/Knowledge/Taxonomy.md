@@ -1,0 +1,1 @@
+In Knowledge Management, a taxonomy is a hierarchical, controlled classification system that organizes information to improve retrieval and search. By establishing a shared vocabulary and logical relationships, it helps teams efficiently categorize, navigate, and discover enterprise knowledge.

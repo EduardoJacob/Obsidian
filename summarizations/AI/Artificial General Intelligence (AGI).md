@@ -1,0 +1,1 @@
+Artificial General Intelligence (AGI) is a hypothetical AI with human-level cognitive flexibility across diverse tasks. Unlike current Narrow AI, AGI can generalize, reason, and learn new skills. AGI remains unachieved, though current frontier models are considered AGI-adjacent.

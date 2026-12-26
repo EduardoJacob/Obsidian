@@ -1,0 +1,1 @@
+AI skills are modular instruction packages. They use explicit triggering, where users directly invoke them for predictability, or implicit triggering, where agents autonomously load them based on metadata, balancing context efficiency with seamless workflow automation.

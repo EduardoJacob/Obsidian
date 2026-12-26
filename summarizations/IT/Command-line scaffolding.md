@@ -1,0 +1,1 @@
+Command-line scaffolding uses terminal tools to automatically generate a software project's initial directory structure, configuration files, and boilerplate code. This universal development practice provides a ready-made starting point, saving time on manual setup so programmers can focus on functionality.

@@ -1,0 +1,1 @@
+O TikTok foi criado pela empresa chinesa ByteDance, fundada em Pequim por Zhang Yiming. Lançado inicialmente na China como Douyin em 2016, a versão internacional surgiu em 2017 e expandiu-se globalmente após adquirir a Musical.ly.

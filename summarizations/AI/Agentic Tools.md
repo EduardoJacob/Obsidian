@@ -1,0 +1,1 @@
+This note categorizes the main agentic AI market into five segments: developer frameworks and SDKs, autonomous coding agents, visual no-code workflow builders, general-purpose browser and computer-use tools, and enterprise-focused vertical agent platforms.

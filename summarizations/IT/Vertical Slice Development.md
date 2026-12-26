@@ -1,0 +1,1 @@
+Vertical slice development builds software by delivering thin, end-to-end features through every technical layer one at a time. This approach ensures early feedback, reduces integration risks, clarifies project scope, and groups code by features rather than shared layers.

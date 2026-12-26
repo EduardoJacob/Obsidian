@@ -1,0 +1,1 @@
+Pragmatism is a philosophy evaluating ideas by their practical consequences and real-world usefulness rather than abstract truths. Developed by thinkers like Peirce, James, and Dewey, it values action, provisional knowledge, and results over rigid ideology.

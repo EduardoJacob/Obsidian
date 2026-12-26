@@ -1,0 +1,1 @@
+Hermes Agent was created by Nous Research. It is an open-source, self-improving, and model-agnostic AI assistant that supports persistent memory, local or cloud deployment, and integration with major messaging platforms.

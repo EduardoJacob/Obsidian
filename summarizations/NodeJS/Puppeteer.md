@@ -1,0 +1,1 @@
+Puppeteer is a Node.js library providing a high-level API to control Chrome or Chromium via the DevTools Protocol. Created by Google, it automates tasks like web scraping, end-to-end testing, and generating screenshots or PDFs in headless or headful modes.

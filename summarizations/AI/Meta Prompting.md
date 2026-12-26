@@ -1,0 +1,1 @@
+Meta prompting uses an LLM to generate, optimize, or structure prompts for AI rather than writing them manually. It shifts human effort from trial-and-error tuning to high-level goal definition, creating reusable reasoning templates and automated prompt engineering workflows.

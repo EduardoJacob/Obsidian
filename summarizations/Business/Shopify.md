@@ -1,0 +1,1 @@
+A Shopify permite criar uma loja online independente e alojada na cloud, sem precisar de alojamento próprio ou domínio inicial. Diferente de marketplaces como a Amazon, a tua loja tem identidade exclusiva, embora possas integrá-la com plataformas globais.

@@ -1,0 +1,1 @@
+A programming language toolchain is the specific set of utilities used to build, test, and run code. In contrast, an ecosystem is the broader, holistic environment encompassing that toolchain alongside libraries, frameworks, package repositories, IDEs, and the developer community.

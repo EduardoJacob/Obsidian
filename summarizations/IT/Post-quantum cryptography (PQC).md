@@ -1,0 +1,1 @@
+Post-quantum cryptography (PQC) provides software-based security algorithms designed to protect classical hardware from future quantum computer attacks. Driven by NIST standards and lattice-based mathematics, organizations are actively adopting PQC to prevent long-term data decryption threats.

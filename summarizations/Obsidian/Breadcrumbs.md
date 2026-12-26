@@ -1,0 +1,1 @@
+In the Obsidian Breadcrumbs plugin, "breadcrumbs" represent the graph theory concept of a directed path or predecessor trail. It models notes as nodes and hierarchical relationships as typed edges, allowing you to trace ancestor trails back to root notes.

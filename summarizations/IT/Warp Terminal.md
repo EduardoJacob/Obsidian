@@ -1,0 +1,1 @@
+Warp is a terminal emulator, not a shell language. It hosts your system's default shell, which varies by OS: macOS uses zsh, Linux uses bash, and Windows uses PowerShell. You can switch between supported shells in Warp's settings.

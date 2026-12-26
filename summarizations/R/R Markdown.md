@@ -1,0 +1,1 @@
+R Markdown supports including child `.Rmd` files inside a parent document using the `knitr` `child` chunk option. Child files share the parent's environment, omit YAML headers, and enable modular, reproducible report generation.

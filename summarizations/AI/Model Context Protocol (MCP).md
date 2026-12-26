@@ -1,0 +1,1 @@
+A tool call is an LLM's output requesting an action, whereas MCP is a standardized protocol connecting models to external systems. When using local models via OpenCode, MCP web access must be configured inside OpenCode, not LM Studio.

@@ -1,0 +1,1 @@
+A Terminal User Interface (TUI) provides a dynamic, keyboard-driven text dashboard within the command line. For AI agents, TUIs improve workflows by offering multi-pane visual layouts, human-in-the-loop approvals, and real-time session tracking without requiring context-switching.

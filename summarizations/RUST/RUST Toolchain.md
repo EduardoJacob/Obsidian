@@ -1,0 +1,1 @@
+The Rust toolchain is an integrated set of tools—managed by `rustup`, compiled by `rustc`, and built with `cargo`—that handles compilation, dependency management, formatting, and linting. It uses release channels and editions to maintain stability while evolving the language.
